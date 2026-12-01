@@ -17,12 +17,11 @@
 
 <p align="center">
   <a href="#-about-the-project">About</a> •
-  <a href="#-key-features">Features</a> •
-  <a href="#-object-oriented-programming-principles">OOP Design</a> •
-  <a href="#-uml-class-diagram">UML</a> •
-  <a href="#-how-to-run-the-program">How to Run</a> •
-  <a href="#-application-screenshots-and-highlights">Screenshots</a> •
-  <a href="#-team-members">Team</a>
+  <a href="#key-features">Features</a> •
+  <a href="#object-oriented-programming-principles">OOP Design</a> •
+  <a href="#how-to-run-the-program">How to Run</a> •
+  <a href="#%EF%B8%8F-application-screenshots-and-highlights">Screenshots</a> •
+  <a href="#team-members">Team</a>
 </p>
 
 ---
@@ -137,7 +136,7 @@ Pa-Ihee/
 │   ├── MaintenanceHistory.png
 │   ├── MaintenanceQueue.png
 │   ├── ReportAnIssue.png
-│   └── Student:FacultyDashboard.png
+│   └── Student:Faculty Dashboard.png
 │
 ├── src/
 │   │
